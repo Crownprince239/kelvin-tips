@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelvin Tips — Football Predictions & Betting Tips</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <div>
+        <h1>Kelvin Tips</h1>
+        <p class="tagline">Match Analysis &amp; Football Predictions</p>
+      </div>
+      <span class="badge" id="today-date">13 Dec 2026</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="quick-actions">
+      <h2>Quick Access</h2>
+      <div class="action-buttons">
+        <button type="button" class="action-btn active" id="free-odds-btn">Free Odds</button>
+        <button type="button" class="action-btn" id="vip-btn">VIP Subscription</button>
+        <button type="button" class="action-btn" id="free-over-btn">Free Over</button>
+      </div>
+    </section>
+
+    <!-- Hidden VIP Section: Opens when VIP Subscription is pressed -->
+    <section id="vip-section" class="vip-section" hidden>
+      <h2>VIP Subscription Plans</h2>
+      <p class="vip-subtitle">Select a VIP plan to unlock high-odds slips:</p>
+
+      <div class="plans-grid">
+        <div class="plan-card">
+          <h3>Daily VIP</h3>
+          <p class="plan-price">UGX 1,000</p>
+          <p class="plan-desc">24-hour access to today's VIP odds</p>
+          <button type="button" class="action-btn select-plan-btn" data-plan="Daily VIP (UGX 1,000)">Choose Daily</button>
+        </div>
+
+        <div class="plan-card">
+          <h3>Weekly VIP</h3>
+          <p class="plan-price">UGX 5,000</p>
+          <p class="plan-desc">7 days of VIP slips &amp; weekend accumulators</p>
+          <button type="button" class="action-btn select-plan-btn" data-plan="Weekly VIP (UGX 5,000)">Choose Weekly</button>
+        </div>
+
+        <div class="plan-card">
+          <h3>Monthly VIP</h3>
+          <p class="plan-price">UGX 18,000</p>
+          <p class="plan-desc">30 days full VIP access &amp; priority support</p>
+          <button type="button" class="action-btn select-plan-btn" data-plan="Monthly VIP (UGX 18,000)">Choose Monthly</button>
+        </div>
+      </div>
+
+      <p id="selected-plan-msg" class="vip-notice" hidden></p>
+
+      <h3 class="vip-odds-heading">VIP High-Odds Picks</h3>
+      <div id="vip-tips-list" class="tips-grid"></div>
+    </section>
+
+    <section class="filter-bar">
+      <h2>Filter Predictions</h2>
+      <div class="filter-buttons">
+        <button type="button" class="filter-btn active" data-market="all">All Tips</button>
+        <button type="button" class="filter-btn" data-market="1X2">Match Result (1X2)</button>
+        <button type="button" class="filter-btn" data-market="BTTS">Both Teams to Score</button>
+        <button type="button" class="filter-btn" data-market="Over 2.5">Over 2.5 Goals</button>
+      </div>
+    </section>
+
+    <section class="tips-section">
+      <h2>Today's Featured Tips</h2>
+      <div id="tips-list" class="tips-grid"></div>
+    </section>
+
+    <section class="disclaimer-box">
+      <h3>Responsible Play Notice</h3>
+      <p>
+        Football predictions are based on form, statistics, and match analysis—never guaranteed outcomes.
+        Set a strict budget and bet responsibly (18+).
+      </p>
+    </section>
+  </main>
+
+  <!-- Floating Direct Chat Button (Replace 256700000000 with your real WhatsApp number) -->
+  <a
+    id="direct-chat-btn"
+    href="https://wa.me/256700000000?text=Hello%20Kelvin%20Tips%2C%20I%20would%20like%20to%20join%20VIP."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-chat-btn"
+  >
+    Direct Chat
+  </a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Kelvin Tips. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html><header class="site-header">
+    <div class="container header-flex">
+      <div>
+        <h1>Kelvin Tips</h1>
+        <p class="tagline">Match Analysis &amp; Football Predictions</p>
+      </div>
+      <div class="header-right">
+        <span class="wallet-pill" id="wallet-display">Balance: UGX 25,000</span>
+        <span class="badge" id="today-date">13 Dec 2026</span>
+      </div>
+    </div>
+  </header><!-- Checkout Form: Appears after choosing a VIP plan -->
+      <div id="checkout-box" class="checkout-box" hidden>
+        <p id="selected-plan-msg" class="vip-notice"></p>
+        <div class="checkout-row">
+          <label for="phone-input" class="checkout-label">Mobile Money Number:</label>
+          <input
+            type="tel"
+            id="phone-input"
+            class="phone-input"
+            placeholder="e.g. 0772123456 or 256772123456"
+            required
+          />
+          <button type="button" class="action-btn pay-btn" id="confirm-pay-btn">
+            Pay &amp; Subscribe
+          </button>
+        </div>
+        <p id="payment-status-msg" class="payment-status" hidden></p>
+      </div>
